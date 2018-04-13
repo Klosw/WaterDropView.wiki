@@ -1,5 +1,5 @@
 * ## 创建对象 
-* ### mainfast.xml  
+> * ### mainfast.xml  
 <pre>
     <code>
      &lt;com.han.waterdropview.WaterDropView
@@ -10,14 +10,14 @@
     </code>
 </pre>
 
-* ### Java  
+> * ### Java  
 <pre class="java">
  <code>
       WaterDropView mWaterDropView = new WaterDropView();
 
  </code>
 </pre>
-* ## 添加数据 删除数据
+> * ## 添加数据 删除数据
 
 <pre class="java">
  <code>
@@ -33,7 +33,7 @@
  </code>
 </pre>
 
-* ## 添加监听
+> * ## 添加监听
 <pre class="java">
  <code>
          //点击事件
