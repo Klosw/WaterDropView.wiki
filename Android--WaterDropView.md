@@ -67,7 +67,7 @@
              * @return
              */
             @Override
-            public String getText(TextView textView, Object object, int index) {
+            public CharSequence getText(TextView textView, Object object, int index) {
                 // textView.setTextColor(0xFF000000);
                 return super.getText(textView, object, index) + " c";//返回文字
             }
